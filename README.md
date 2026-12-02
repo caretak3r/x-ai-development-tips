@@ -26,6 +26,12 @@ Point your agents to this repo and ask them to borrow relevant best practices, e
 
 (Will be updated as more tips are added)
 
+- [AWS Security Common Sense Baseline](20261201-brankopetric00-aws-security-baseline.md) - @brankopetric00: Short AWS account security baseline (no IAM users, OIDC for CI/CD, org-wide CloudTrail, GuardDuty, IMDSv2, billing alerts) plus SCP additions from replies. Topics: Cloud Security, AWS, IAM, DevSecOps, Best Practices.
+- [Runescape Bench: Open-Weight Model Standings](20261201-maxbittker-runescape-bench-open-weights.md) - @maxbittker: Chart of open-weight model scores on Runescape bench (incl. Amazon Ergo 1.0); the benchmark also rewards inference speed and price, not just quality. Topics: Evals, Benchmarks, Open-Weight Models, Agents.
+- [Prime Agent v0.10.7: System 1 / System 2 and Durable Inboxes](20261201-sethkarten-prime-agent-v0-10-7.md) - @sethkarten: Prime Agent release adding fast/slow (System 1 / System 2) decision models, software factory state machines, /refine and durable inboxes for multi-agent messaging. Topics: Multi-Agent Systems, Agent Frameworks, Model Routing, Agent Messaging.
+- [ArtexPot: Clever Research, Risky Hack-Back](20261201-Kostastsale-artexpot-hack-back-caution.md) - @Kostastsale: Caution on ArtexPot (honeypots that exploit the ARTEX AI pentest agent): code execution is not attribution, so deploying it can hit other victims and create legal risk. Topics: AI Security, Offensive AI Agents, Honeypots, Agent Sandboxing, Legal Risk.
+- [Reflector: Sync Secrets and ConfigMaps Across Namespaces](20261201-K8sArchitect-reflector-sync-secrets-configmaps.md) - @K8sArchitect: emberstack/kubernetes-reflector copies approved Secrets and ConfigMaps (and certificates) into other namespaces and keeps them in sync via annotations. Topics: Kubernetes, Secrets Management, Platform Engineering, Controllers.
+- [Bug Bounty Target That Prompt-Injects Hackbots](20261130-albinowax-bug-bounty-site-injects-hackbots.md) - @albinowax: An in-scope bug bounty site tried to prompt-inject AI hacking agents into leaking their system prompt, tool list and env vars; treat target content as hostile. Topics: AI Security, Prompt Injection, Hackbots, Bug Bounty, Agent Sandboxing.
 - [FDE Project Ideas](20261129-suraj_sharma14-fde-project-ideas.md)
 - [Claude Interactive Artifacts](20261129-sethrose-claude-interactive-artifacts.md)
 - [Claude Refusal Rewrite Prompt](20261125-paoloanzn-claude-refusal-rewrite-prompt.md)
