@@ -10,7 +10,11 @@
 >
 > Great advice @shadcn. 
 
-*(Image attached in original post – likely the specific prompt or instructions)*
+## Media
+
+![Prompt or instructions image](https://pbs.twimg.com/media/HYUiSbgXEAAde4g.jpg)
+
+*(Local copy stored as media/20261129-sethrose-claude-interactive-artifacts.jpg when fully synced)*
 
 ## Extracted Tip / Why Useful
 
