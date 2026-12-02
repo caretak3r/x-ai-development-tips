@@ -53,5 +53,8 @@ Point your agents to this repo and ask them to borrow relevant best practices, e
 - [Claude Code Reverse Engineering Team](20261018-Gyome1_-claude-code-re-team.md)
 - [Cloudflare Security Audit Skill](20261021-jurbed-cloudflare-security-audit-skill.md)
 - [Best Uncensored Models Snapshot](20261108-DeRonin_-best-uncensored-models.md)
+- [Two-Monorepo Platform Architecture for the Agent Era](20261129-zekramu-two-monorepo-platform-architecture.md) - @zekramu: One monorepo for services, one for deploy/GitOps/IaC, with pre-commit policy checks, change-aware CI, caching and agent helper tools. Topics: Platform Engineering, Kubernetes, GitOps, Monorepo, Agents.
+- [Agent Infrastructure for 2027: Six Shifts](20261128-bibryam-agent-infrastructure-six-shifts-2027.md) - @bibryam: Six infrastructure shifts agents bring: control flow, actor compute, state, stronger isolation, egress control and agent identity. Topics: Agent Infrastructure, Sandboxing, Workload Identity, Egress Control, Kubernetes.
+- [Caution on LLM-Written eBPF Shields](20261124-alexgartrell-llm-written-ebpf-shields-risk.md) - @alexgartrell: Critique of agents writing eBPF controls: the verifier prevents infinite loops, not data leaks; better uses are observability and RL. Topics: eBPF, AI Security, Agents, Kernel Security, Observability.
 
 More tips from additional pages of bookmarks and likes (continuing back toward Nov 2025) will be added over time.
