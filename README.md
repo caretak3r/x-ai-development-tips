@@ -1,2 +1,57 @@
-# x-ai-development-tips
-Curated AI development tips, tricks, and best practices extracted from X bookmarks and likes (Nov 2025 - Dec 2026). For agents to reference.
+# AI Development Tips from X
+
+This repository collects useful AI development-related tips, tricks, best practices, and tidbits from my X (Twitter) bookmarks and likes.
+
+The goal is to have a logical, up-to-date place where agents can reference these without needing to dig through the X app.
+
+## Structure
+
+Each tip is in its own Markdown file named with the format:
+
+`YYYYMMDD-username-short-slug.md`
+
+Files include:
+- Source post URL
+- Original text (or key excerpt)
+- Why it's useful / extracted tip
+- Related topics
+
+## How to use with agents
+
+Point your agents to this repo and ask them to borrow relevant best practices, e.g.:
+
+> "Hey, can we borrow some of the best practices or tips and tricks from the x-ai-development-tips repo?"
+
+## Index
+
+(Will be updated as more tips are added)
+
+- [FDE Project Ideas](20261129-suraj_sharma14-fde-project-ideas.md)
+- [Claude Interactive Artifacts](20261129-sethrose-claude-interactive-artifacts.md)
+- [Claude Refusal Rewrite Prompt](20261125-paoloanzn-claude-refusal-rewrite-prompt.md)
+- [Parallel Computer Use for Agents](20261126-blelbach-parallel-computer-use.md)
+- [Raw x86 LLM Inference](20261126-superalesha-raw-x86-llm-inference.md)
+- [vLLM Production Stack on Kubernetes](20261123-K8sArchitect-vllm-production-stack.md)
+- [AI Agents Need Identity, Not Secrets](20261122-bibryam-ai-agents-identity-not-secrets.md)
+- [Decompile Mobile Apps with Claude Code](20261124-Sad_HAMs_-decompile-apps-with-claude.md)
+- [Xalgorix Open-Source AI Pentester](20261123-ngnicky-xalgorix-ai-pentester.md)
+- [Wi-Fi / Network Diagnosis Prompt](20261123-brunovolpato-wifi-network-diagnosis-prompt.md)
+- [CVE Reachability Triage with LLM](20261122-Dinosn-reachability-triage-llm.md)
+- [AI Swarm Orchestrator Harness](20261119-in19h-ai-swarm-orchestrator.md)
+- [AtlasKV: Knowledge Graph in LLM](20261119-HowToPrompt__-atlaskv-kg-in-llm.md)
+- [Shield: AI-Native Defense Against Agents](20261119-OrcaRouter-shield-ai-defense.md)
+- [System One Models as Harness Tools](20261119-dillon_mulroy-system-one-models-harness.md)
+- [LLM Vector Steering Tool](20261117-RileyRalmuto-llm-vector-steering.md)
+- [Kite Multi-Cluster Kubernetes Workspace](20261116-K8sArchitect-kite-multi-cluster-k8s.md)
+- [LangGraph Agents as Kubernetes Workers](20261114-K8sArchitect-langgraph-k8s-workers.md)
+- [Open Models Local Pack](20261114-superalesha-open-models-pack.md)
+- [AI Software Factory on Kubernetes](20261110-piotr_minkowski-ai-software-factory-k8s.md)
+- [AWS AI Vulnerability Harness](20261110-mqst_-aws-ai-vulnerability-harness.md)
+- [THREAT_MODEL.md for AI Auditing](20260918-nisedo-threat-model-md-ai-auditing.md)
+- [Memvid Single-File RAG](20261026-oliviscusAI-memvid-single-file-rag.md)
+- [Self-Improving Programs via Logging](20261026-kunchenguid-self-improving-via-logging.md)
+- [Claude Code Reverse Engineering Team](20261018-Gyome1_-claude-code-re-team.md)
+- [Cloudflare Security Audit Skill](20261021-jurbed-cloudflare-security-audit-skill.md)
+- [Best Uncensored Models Snapshot](20261108-DeRonin_-best-uncensored-models.md)
+
+More tips from additional pages of bookmarks and likes (continuing back toward Nov 2025) will be added over time.
